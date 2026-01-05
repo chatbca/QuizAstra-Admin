@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Overrides for API 23+ -->
+    <style name="Theme.User_p" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Status bar icon color (only on API 23+) -->
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

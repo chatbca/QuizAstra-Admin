@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark mode palette -->
+    <!-- Surfaces and backgrounds -->
+    <color name="background">#121212</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="surface_variant">#2A2A2A</color>
+
+    <!-- On colors (text/icon colors on top of surfaces/background) -->
+    <color name="on_background">#FFFFFF</color>
+    <color name="on_surface">#FFFFFF</color>
+    <color name="on_surface_variant">#BDBDBD</color>
+
+    <!-- Keep brand colors the same for now (ensures contrast on dark surfaces) -->
+    <color name="primary_500">#2196F3</color>
+    <color name="secondary_500">#9C27B0</color>
+    <color name="accent_500">#FF9800</color>
+
+    <!-- On brand colors -->
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_accent">#212121</color>
+
+    <!-- Status colors -->
+    <color name="success_500">#4CAF50</color>
+    <color name="warning_500">#FFC107</color>
+    <color name="error_500">#F44336</color>
+
+    <color name="on_success">#FFFFFF</color>
+    <color name="on_warning">#212121</color>
+    <color name="on_error">#FFFFFF</color>
+</resources>

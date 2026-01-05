@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/Users/ASUS/AndroidStudioProjects/user_p/app/src/main/res/drawable/ic_back.xml" value="0.1935" />
+        <entry key="..\:/Users/ASUS/AndroidStudioProjects/user_p/app/src/main/res/drawable/list_selector_background.xml" value="0.186" />
+        <entry key="..\:/Users/ASUS/AndroidStudioProjects/user_p/app/src/main/res/layout/activity_admin_dashboard.xml" value="0.18541666666666667" />
+        <entry key="..\:/Users/ASUS/AndroidStudioProjects/user_p/app/src/main/res/layout/activity_admin_login.xml" value="0.18541666666666667" />
+        <entry key="..\:/Users/ASUS/AndroidStudioProjects/user_p/app/src/main/res/layout/activity_badge_list.xml" value="0.18541666666666667" />
+        <entry key="..\:/Users/ASUS/AndroidStudioProjects/user_p/app/src/main/res/layout/activity_badge_management.xml" value="0.18541666666666667" />
+        <entry key="..\:/Users/ASUS/AndroidStudioProjects/user_p/app/src/main/res/layout/activity_category_management.xml" value="0.3625" />
+        <entry key="..\:/Users/ASUS/AndroidStudioProjects/user_p/app/src/main/res/layout/activity_leaderboard.xml" value="0.18541666666666667" />
+        <entry key="..\:/Users/ASUS/AndroidStudioProjects/user_p/app/src/main/res/layout/activity_main.xml" value="0.25" />
+        <entry key="..\:/Users/ASUS/AndroidStudioProjects/user_p/app/src/main/res/layout/activity_question_editor.xml" value="0.3625" />
+        <entry key="..\:/Users/ASUS/AndroidStudioProjects/user_p/app/src/main/res/layout/activity_question_management.xml" value="0.3625" />
+        <entry key="..\:/Users/ASUS/AndroidStudioProjects/user_p/app/src/main/res/layout/activity_user_details.xml" value="0.22" />
+        <entry key="..\:/Users/ASUS/AndroidStudioProjects/user_p/app/src/main/res/layout/fragment_dashboard.xml" value="0.18541666666666667" />
+        <entry key="..\:/Users/ASUS/AndroidStudioProjects/user_p/app/src/main/res/layout/item_category.xml" value="0.18541666666666667" />
+        <entry key="..\:/Users/ASUS/AndroidStudioProjects/user_p/app/src/main/res/layout/item_question.xml" value="0.18541666666666667" />
+        <entry key="..\:/Users/ASUS/AndroidStudioProjects/user_p/app/src/main/res/layout/item_user.xml" value="0.1" />
+        <entry key="..\:/Users/ASUS/AndroidStudioProjects/user_p/app/src/main/res/layout/user_item.xml" value="0.16574074074074074" />
+        <entry key="..\:/Users/sameeksha/AndroidStudioProjects/user_p/app/src/main/res/layout/activity_main.xml" value="0.15489130434782608" />
+        <entry key="..\:/Users/sameeksha/AndroidStudioProjects/user_p/app/src/main/res/layout/activity_user_details.xml" value="0.15489130434782608" />
+        <entry key="..\:/Users/sameeksha/AndroidStudioProjects/user_p/app/src/main/res/layout/item_user.xml" value="0.15489130434782608" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="Embedded JDK" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>
